@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ChemEdu – Mëso kiminë online. Kimi Analitike, shkollë e mesme dhe klasat 6–9. Mësim individual dhe në grup.">
+  <title>ChemEdu | Learn Chemistry. Understand the Science.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#0d9488">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="header__logo">
+        <span class="header__logo-icon" aria-hidden="true">🧪</span>
+        <span class="header__brand">
+          <strong>ChemEdu</strong>
+          <small>Learn Chemistry. Understand the Science.</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Kryesore">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Kryefaqja</a></li>
+          <li><a href="#kurset" class="nav__link">Kurset</a></li>
+          <li><a href="#galeria" class="nav__link">Galeria</a></li>
+          <li><a href="#mesim" class="nav__link">Mësimi</a></li>
+          <li><a href="#cmimet" class="nav__link">Çmimet</a></li>
+          <li><a href="#kontakt" class="nav__link nav__link--cta">Kontakt</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Hap menunë" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="hero__badge">🧪 ChemEdu</span>
+          <h1 class="hero__title">Hyr në magjinë e <em>shkencës</em>. Zbulo kiminë ndryshe.</h1>
+          <p class="hero__tagline">Learn Chemistry. Understand the Science.</p>
+          <p class="hero__text">
+            Mirë se vini në ChemEdu – një hapësirë moderne për të mësuar, kuptuar dhe eksploruar kiminë,
+            nga konceptet bazë deri te temat universitare. Nga një formulë e thjeshtë deri te proceset komplekse
+            kimike, çdo temë mund të bëhet e kuptueshme kur shpjegohet në mënyrën e duhur.
+          </p>
+          <p class="hero__highlight">✨ Fillo udhëtimin tënd në botën e kimisë.</p>
+          <div class="hero__actions">
+            <a href="#kontakt" class="btn btn--primary">Fillo tani</a>
+            <a href="#kurset" class="btn btn--outline">Shiko kurset</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay">
+          <div class="mascot-stage" id="heroMascot">
+            <div class="mascot-speech" id="heroSpeech" hidden>
+              <p>Përshëndetje! Unë jam <strong>Chemi</strong> 🧪</p>
+            </div>
+            <button class="mascot mascot--hero" id="mascotBtn" type="button" aria-label="Chemi – kliko për një tip kimi">
+              <svg class="mascot__svg" viewBox="0 0 220 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#5eead4"/>
+                    <stop offset="100%" stop-color="#0d9488"/>
+                  </linearGradient>
+                  <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.9"/>
+                    <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.75"/>
+                  </linearGradient>
+                  <clipPath id="flaskClip">
+                    <path d="M78 78 L78 118 Q78 130 88 145 L55 220 Q48 235 70 245 L150 245 Q172 235 165 220 L132 145 Q142 130 142 118 L142 78 Z"/>
+                  </clipPath>
+                </defs>
+                <!-- Shadow -->
+                <ellipse class="mascot__shadow" cx="110" cy="258" rx="55" ry="8" fill="#0f766e" opacity="0.18"/>
+                <!-- Flask body -->
+                <path class="mascot__flask" d="M78 78 L78 118 Q78 130 88 145 L55 220 Q48 235 70 245 L150 245 Q172 235 165 220 L132 145 Q142 130 142 118 L142 78 Z" fill="url(#glassGrad)" stroke="#0f766e" stroke-width="3"/>
+                <!-- Liquid -->
+                <g clip-path="url(#flaskClip)">
+                  <rect class="mascot__liquid" x="48" y="175" width="124" height="80" fill="url(#liquidGrad)"/>
+                  <path class="mascot__wave" d="M48 178 Q68 168 88 178 Q108 188 128 178 Q148 168 172 178 L172 260 L48 260 Z" fill="#2dd4bf" opacity="0.5"/>
+                </g>
+                <!-- Bubbles -->
+                <g class="mascot__bubbles" clip-path="url(#flaskClip)">
+                  <circle class="bubble bubble--1" cx="90" cy="210" r="5" fill="#fff" opacity="0.55"/>
+                  <circle class="bubble bubble--2" cx="120" cy="200" r="3.5" fill="#fff" opacity="0.45"/>
+                  <circle class="bubble bubble--3" cx="105" cy="225" r="4" fill="#fff" opacity="0.5"/>
+                  <circle class="bubble bubble--4" cx="135" cy="215" r="2.5" fill="#fff" opacity="0.4"/>
+                </g>
+                <!-- Neck -->
+                <rect x="78" y="48" width="64" height="32" rx="4" fill="url(#glassGrad)" stroke="#0f766e" stroke-width="3"/>
+                <!-- Rim -->
+                <rect x="70" y="40" width="80" height="12" rx="4" fill="#99f6e4" stroke="#0f766e" stroke-width="2.5"/>
+                <!-- Smart glasses -->
+                <g class="mascot__glasses">
+                  <rect x="72" y="155" width="32" height="26" rx="8" fill="none" stroke="#134e4a" stroke-width="3.5"/>
+                  <rect x="116" y="155" width="32" height="26" rx="8" fill="none" stroke="#134e4a" stroke-width="3.5"/>
+                  <line x1="104" y1="168" x2="116" y2="168" stroke="#134e4a" stroke-width="3"/>
+                  <line x1="72" y1="168" x2="62" y2="162" stroke="#134e4a" stroke-width="2.5"/>
+                  <line x1="148" y1="168" x2="158" y2="162" stroke="#134e4a" stroke-width="2.5"/>
+                  <rect x="76" y="158" width="10" height="6" rx="2" fill="#fff" opacity="0.55"/>
+                  <rect x="120" y="158" width="10" height="6" rx="2" fill="#fff" opacity="0.55"/>
+                </g>
+                <!-- Eyes -->
+                <g class="mascot__eyes">
+                  <ellipse class="eye eye--l" cx="88" cy="168" rx="5" ry="6" fill="#134e4a"/>
+                  <ellipse class="eye eye--r" cx="132" cy="168" rx="5" ry="6" fill="#134e4a"/>
+                  <circle class="eye-shine" cx="90" cy="166" r="1.8" fill="#fff"/>
+                  <circle class="eye-shine" cx="134" cy="166" r="1.8" fill="#fff"/>
+                </g>
+                <!-- Smile -->
+                <path class="mascot__smile" d="M98 192 Q110 202 122 192" fill="none" stroke="#134e4a" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Cheek blush -->
+                <ellipse cx="78" cy="185" rx="7" ry="4" fill="#f472b6" opacity="0.35"/>
+                <ellipse cx="142" cy="185" rx="7" ry="4" fill="#f472b6" opacity="0.35"/>
+                <!-- Graduation cap (smart look) -->
+                <g class="mascot__cap">
+                  <polygon points="110,18 55,38 110,52 165,38" fill="#134e4a"/>
+                  <rect x="95" y="38" width="30" height="10" fill="#0f766e"/>
+                  <circle cx="110" cy="18" r="4" fill="#fbbf24"/>
+                  <line class="mascot__tassel" x1="155" y1="38" x2="168" y2="58" stroke="#fbbf24" stroke-width="2.5"/>
+                  <circle cx="168" cy="60" r="4" fill="#fbbf24"/>
+                </g>
+                <!-- Sparkles -->
+                <g class="mascot__sparkles">
+                  <circle class="spark spark--1" cx="40" cy="100" r="3" fill="#fbbf24"/>
+                  <circle class="spark spark--2" cx="185" cy="120" r="2.5" fill="#818cf8"/>
+                  <circle class="spark spark--3" cx="35" cy="180" r="2" fill="#14b8a6"/>
+                  <circle class="spark spark--4" cx="190" cy="190" r="3" fill="#f472b6"/>
+                </g>
+              </svg>
+              <span class="mascot__hint">Kliko Chemi!</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floating companion -->
+    <div class="chemi-float" id="chemiFloat" aria-live="polite">
+      <div class="chemi-float__bubble" id="floatBubble" hidden>
+        <p id="floatTip"></p>
+        <button type="button" class="chemi-float__close" id="floatClose" aria-label="Mbyll">×</button>
+      </div>
+      <button type="button" class="chemi-float__btn" id="floatBtn" aria-label="Kërko tip nga Chemi">
+        <svg viewBox="0 0 80 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="fLiquid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#5eead4"/>
+              <stop offset="100%" stop-color="#0d9488"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="40" cy="94" rx="18" ry="3" fill="#0f766e" opacity="0.2"/>
+          <path d="M28 28 L28 42 Q28 48 32 54 L20 80 Q17 88 26 90 L54 90 Q63 88 60 80 L48 54 Q52 48 52 42 L52 28 Z" fill="#bae6fd" stroke="#0f766e" stroke-width="2" opacity="0.9"/>
+          <path d="M20 72 L20 80 Q17 88 26 90 L54 90 Q63 88 60 80 L60 72 Z" fill="url(#fLiquid)"/>
+          <rect x="28" y="16" width="24" height="14" rx="2" fill="#bae6fd" stroke="#0f766e" stroke-width="2"/>
+          <rect x="24" y="12" width="32" height="6" rx="2" fill="#99f6e4" stroke="#0f766e" stroke-width="1.5"/>
+          <circle cx="34" cy="62" r="3.5" fill="none" stroke="#134e4a" stroke-width="1.8"/>
+          <circle cx="46" cy="62" r="3.5" fill="none" stroke="#134e4a" stroke-width="1.8"/>
+          <line x1="37.5" y1="62" x2="42.5" y2="62" stroke="#134e4a" stroke-width="1.5"/>
+          <circle cx="34" cy="62" r="1.2" fill="#134e4a"/>
+          <circle cx="46" cy="62" r="1.2" fill="#134e4a"/>
+          <path d="M36 70 Q40 74 44 70" fill="none" stroke="#134e4a" stroke-width="1.5" stroke-linecap="round"/>
+          <polygon points="40,4 22,12 40,18 58,12" fill="#134e4a"/>
+          <circle cx="40" cy="4" r="2" fill="#fbbf24"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Photo strip -->
+    <section class="photo-strip" aria-label="Atmosfera e kimisë">
+      <div class="photo-strip__track" id="photoStrip">
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1200&q=80" data-caption="Eksperimente në laborator">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=480&q=75" alt="Laborator kimi me enë qelqi" loading="lazy" width="480" height="320">
+          <span>Laborator</span>
+        </button>
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?w=1200&q=80" data-caption="Reaksione me ngjyra">
+          <img src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?w=480&q=75" alt="Lëngje kimike me ngjyra" loading="lazy" width="480" height="320">
+          <span>Reaksione</span>
+        </button>
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&q=80" data-caption="Shkencë dhe zbulim">
+          <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=480&q=75" alt="Mikroskop dhe shkencë" loading="lazy" width="480" height="320">
+          <span>Zbulim</span>
+        </button>
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&q=80" data-caption="Mësim i gjallë">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=480&q=75" alt="Nxënës duke mësuar" loading="lazy" width="480" height="320">
+          <span>Mësim</span>
+        </button>
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200&q=80" data-caption="Kimia e botës reale">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=480&q=75" alt="Shkencëtar në laborator" loading="lazy" width="480" height="320">
+          <span>Praktikë</span>
+        </button>
+        <button type="button" class="photo-strip__item" data-lightbox data-src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=1200&q=80" data-caption="Analizë dhe saktësi">
+          <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=480&q=75" alt="Pipeta dhe analizë" loading="lazy" width="480" height="320">
+          <span>Analizë</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="section section--alt" id="kurset">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Programet tona</span>
+          <h2 class="section__title">Kurset e Kimisë</h2>
+          <p class="section__subtitle">Mësim i strukturuar për çdo nivel – nga klasa 6 deri te universiteti.</p>
+        </header>
+
+        <div class="level-tabs reveal" role="tablist" aria-label="Nivelet e kurseve">
+          <button type="button" class="level-tab is-active" role="tab" aria-selected="true" data-filter="all">Të gjitha</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-filter="uni">Universitet</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-filter="hs">Shkollë e mesme</button>
+          <button type="button" class="level-tab" role="tab" aria-selected="false" data-filter="kids">Klasat 6–9</button>
+        </div>
+
+        <!-- University -->
+        <article class="course-card course-card--featured reveal" id="fakultet" data-level="uni">
+          <div class="course-card__media">
+            <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?w=900&q=80" alt="Student në laborator universiteti" loading="lazy" width="900" height="420">
+            <div class="course-card__media-overlay">
+              <span class="course-card__badge">🎓 Kimi për Fakultet</span>
+            </div>
+          </div>
+          <div class="course-card__body-pad">
+          <h3 class="course-card__title">Kimi Analitike I &amp; II</h3>
+          <p class="course-card__desc">
+            Mësime të strukturuara për studentët që duan të përforcojnë njohuritë, të zgjidhin detyra
+            dhe të përgatiten me sukses për kolokuiume dhe provime.
+          </p>
+          <div class="course-card__grid">
+            <div class="course-card__topics">
+              <h4>Përfshihen:</h4>
+              <ul class="topic-list">
+                <li>Teoria dhe konceptet kryesore të Kimisë Analitike</li>
+                <li>Ekuilibrat kimikë</li>
+                <li>Ekuilibrat acid–bazë</li>
+                <li>Tretësirat dhe llogaritjet e përqendrimit</li>
+                <li>Analiza volumetrike dhe titrimet</li>
+                <li>Precipitimi dhe tretshmëria</li>
+                <li>Kompleksometria</li>
+                <li>Reaksionet redoks dhe elektrokimia</li>
+                <li>Analiza cilësore dhe sasiore</li>
+                <li>Metodat instrumentale të analizës</li>
+                <li>Ushtrime dhe detyra llogaritëse</li>
+              </ul>
+            </div>
+            <div class="course-card__topics course-card__topics--highlight">
+              <h4>Tema, Projekte &amp; Punime</h4>
+              <ul class="topic-list topic-list--accent">
+                <li>Tema nga Kimi Analitike</li>
+                <li>Projekte dhe detyra projektuese</li>
+                <li>Punime seminarike</li>
+                <li>Punime diplome në fushën e Kimisë Analitike</li>
+                <li>Përgatitje për kolokuiume dhe provime</li>
+              </ul>
+            </div>
+          </div>
+          <p class="course-card__note">
+            Mësimi dhe mbështetja përshtaten sipas programit, universitetit dhe temave që dëshiron të përvetësosh.
+          </p>
+          </div>
+        </article>
+
+        <!-- High School -->
+        <article class="course-card reveal" data-level="hs">
+          <div class="course-card__media course-card__media--sm">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&q=80" alt="Nxënës të shkollës së mesme duke mësuar" loading="lazy" width="900" height="360">
+            <div class="course-card__media-overlay">
+              <span class="course-card__badge">🎓 Kimi për Shkollë të Mesme</span>
+            </div>
+          </div>
+          <div class="course-card__body-pad">
+          <div class="year-grid">
+            <div class="year-card year-card--interactive" tabindex="0">
+              <div class="year-card__icon" aria-hidden="true">⚛️</div>
+              <h4>Viti I – Kimi e Përgjithshme</h4>
+              <p>Atomi • Tabela periodike • Lidhjet kimike • Përbërjet • Moli • Stekiometria • Reaksionet kimike</p>
+            </div>
+            <div class="year-card year-card--interactive" tabindex="0">
+              <div class="year-card__icon" aria-hidden="true">🧲</div>
+              <h4>Viti II – Kimi Inorganike</h4>
+              <p>Elementet • Metalet dhe jometalet • Acidet dhe bazat • Tretësirat • pH • Redoks • Elektrokimia</p>
+            </div>
+            <div class="year-card year-card--interactive" tabindex="0">
+              <div class="year-card__icon" aria-hidden="true">🧬</div>
+              <h4>Viti III – Kimi Organike</h4>
+              <p>Hidrokarburet • Alkoolet • Fenolët • Aldehidet • Ketonet • Acidet karboksilike • Esterset • Izomeria</p>
+            </div>
+            <div class="year-card year-card--interactive" tabindex="0">
+              <div class="year-card__icon" aria-hidden="true">🧫</div>
+              <h4>Viti IV – Kimi e Avancuar &amp; Biokimi</h4>
+              <p>Aminoacidet • Proteinat • Karbohidratet • Lipidet • Enzimat • Polimeret • Biomolekulat</p>
+            </div>
+          </div>
+          <p class="course-card__note">Përgatitje për teste, provime, detyra dhe projekte shkollore.</p>
+          </div>
+        </article>
+
+        <!-- Grades 6-9 -->
+        <article class="course-card reveal" data-level="kids">
+          <div class="course-card__media course-card__media--sm">
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d749b?w=900&q=80" alt="Fëmijë duke eksploruar shkencën" loading="lazy" width="900" height="360">
+            <div class="course-card__media-overlay">
+              <span class="course-card__badge">📚 Kimi për Klasat 6–9</span>
+            </div>
+          </div>
+          <div class="course-card__body-pad">
+          <p class="course-card__desc">
+            Një program i përshtatur për nxënësit që duan të ndërtojnë baza të forta dhe të zhvillojnë interesin për shkencën.
+          </p>
+          <ul class="topic-list topic-list--cols">
+            <li>Materia dhe vetitë e saj</li>
+            <li>Substancat dhe përzierjet</li>
+            <li>Atomet dhe elementet</li>
+            <li>Tabela periodike</li>
+            <li>Përbërjet dhe formulat kimike</li>
+            <li>Lidhjet dhe reaksionet kimike</li>
+            <li>Acidet, bazat dhe kripërat</li>
+            <li>Tretësirat</li>
+            <li>Ushtrime dhe detyra</li>
+            <li>Teste dhe përgatitje për vlerësime</li>
+          </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive gallery -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">🔬 Galeria</span>
+          <h2 class="section__title">Bota e kimisë nga afër</h2>
+          <p class="section__subtitle">Kliko fotot për t’i parë më madhe. Hover për efekt 3D.</p>
+        </header>
+        <div class="gallery reveal">
+          <button type="button" class="gallery__item gallery__item--tall tilt-card" data-lightbox data-src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2?w=1200&q=80" data-caption="Laboratori modern">
+            <img src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2?w=600&q=80" alt="Laborator modern kimi" loading="lazy">
+            <span class="gallery__caption">Laboratori</span>
+          </button>
+          <button type="button" class="gallery__item tilt-card" data-lightbox data-src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?w=1200&q=80" data-caption="Ekuacione dhe formula">
+            <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?w=600&q=80" alt="Tabela dhe formula kimike" loading="lazy">
+            <span class="gallery__caption">Formula</span>
+          </button>
+          <button type="button" class="gallery__item tilt-card" data-lightbox data-src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200&q=80" data-caption="Eksperimente praktike">
+            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=600&q=80" alt="Eksperimente me enë kimike" loading="lazy">
+            <span class="gallery__caption">Eksperimente</span>
+          </button>
+          <button type="button" class="gallery__item gallery__item--wide tilt-card" data-lightbox data-src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80" data-caption="Mësim online nga shtëpia">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80" alt="Mësim online në laptop" loading="lazy">
+            <span class="gallery__caption">Mësim online</span>
+          </button>
+          <button type="button" class="gallery__item tilt-card" data-lightbox data-src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=1200&q=80" data-caption="Molekula dhe struktura">
+            <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=600&q=80" alt="Model molekular" loading="lazy">
+            <span class="gallery__caption">Molekula</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mini quiz -->
+    <section class="section section--alt" id="quiz">
+      <div class="container">
+        <div class="quiz reveal">
+          <div class="quiz__visual">
+            <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=700&q=80" alt="Libër dhe shkencë" loading="lazy" width="700" height="480">
+          </div>
+          <div class="quiz__content">
+            <span class="section__label">🎮 Provo veten</span>
+            <h2 class="section__title">Sa e njeh kiminë?</h2>
+            <p class="quiz__q" id="quizQuestion">Cila është formula e ujit?</p>
+            <div class="quiz__options" id="quizOptions">
+              <button type="button" class="quiz__opt" data-correct="false">CO₂</button>
+              <button type="button" class="quiz__opt" data-correct="true">H₂O</button>
+              <button type="button" class="quiz__opt" data-correct="false">NaCl</button>
+              <button type="button" class="quiz__opt" data-correct="false">O₂</button>
+            </div>
+            <p class="quiz__feedback" id="quizFeedback" hidden></p>
+            <button type="button" class="btn btn--outline quiz__next" id="quizNext" hidden>Pyetja tjetër →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personalized -->
+    <section class="section" id="personalizuar">
+      <div class="container">
+        <div class="feature-block reveal">
+          <div class="feature-block__content">
+            <span class="section__label">🎯 Mëso atë që të duhet ty</span>
+            <h2 class="section__title">Mësimi përshtatet sipas teje</h2>
+            <p>Në ChemEdu, mund të zgjedhësh çdo temë, kapitull, detyrë, projekt ose problem nga kimia që dëshiron të punojmë së bashku.</p>
+            <ul class="check-list">
+              <li>Një kapitull që nuk e kupton?</li>
+              <li>Një detyrë që duket e vështirë?</li>
+              <li>Një projekt që duhet përfunduar?</li>
+              <li>Një test, kolokuium apo provim për të cilin duhet të përgatitesh?</li>
+            </ul>
+            <p class="feature-block__emphasis">E marrim hap pas hapi, derisa ta kuptosh.</p>
+          </div>
+          <div class="feature-block__visual">
+            <div class="feature-photo tilt-card">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&q=80" alt="Mësim i personalizuar online" loading="lazy" width="700" height="480">
+            </div>
+            <div class="step-cards">
+              <div class="step-card"><span>1</span> Zgjidh temën</div>
+              <div class="step-card"><span>2</span> Shpjegojmë hap pas hapi</div>
+              <div class="step-card"><span>3</span> Praktikojmë së bashku</div>
+              <div class="step-card"><span>4</span> Ti e kupton!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Learning -->
+    <section class="section section--alt" id="mesim">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">💻 Mësim Online</span>
+          <h2 class="section__title">Si funksionon mësimi?</h2>
+        </header>
+        <div class="cards-grid cards-grid--2 reveal">
+          <div class="info-card info-card--photo tilt-card">
+            <div class="info-card__img">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Mësim individual online" loading="lazy">
+            </div>
+            <div class="info-card__icon">👤</div>
+            <h3>Individual</h3>
+            <p>Mësim i personalizuar, me ritëm dhe program të përshtatur sipas nevojave të tua.</p>
+          </div>
+          <div class="info-card info-card--photo tilt-card">
+            <div class="info-card__img">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="Mësim në grup" loading="lazy">
+            </div>
+            <div class="info-card__icon">👥</div>
+            <h3>Në grup</h3>
+            <p>Mësim interaktiv në grupe të vogla, me ushtrime, diskutime dhe bashkëpunim.</p>
+          </div>
+        </div>
+
+        <div class="includes-block reveal">
+          <h3 class="includes-block__title">📝 Çfarë përfshijnë mësimet?</h3>
+          <div class="includes-grid">
+            <div class="include-item"><span>📖</span> Shpjegime të qarta dhe të strukturuara</div>
+            <div class="include-item"><span>🧮</span> Ushtrime dhe detyra hap pas hapi</div>
+            <div class="include-item"><span>📝</span> Teste dhe materiale praktike</div>
+            <div class="include-item"><span>🎯</span> Përgatitje për teste, kolokuiume dhe provime</div>
+            <div class="include-item"><span>🔬</span> Projekte dhe detyra projektuese</div>
+            <div class="include-item"><span>📚</span> Materiale mësimore sipas temës</div>
+            <div class="include-item"><span>💡</span> Sqarime dhe mbështetje gjatë gjithë procesit</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why ChemEdu -->
+    <section class="section why" id="pse">
+      <div class="why__bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1600&q=70" alt="" loading="lazy">
+      </div>
+      <div class="container">
+        <div class="why__inner reveal">
+          <span class="section__label">🌟 Pse ChemEdu?</span>
+          <h2 class="section__title">Kimia është mënyra se si kuptojmë botën</h2>
+          <p class="why__text">
+            Sepse kimia nuk është vetëm formula dhe reaksione. Kimia është mënyra se si kuptojmë botën përreth nesh.
+            Në ChemEdu, mësojmë ta shohim kiminë me kuriozitet, ta kuptojmë me logjikë dhe ta zbulojmë përmes shkencës.
+          </p>
+          <p class="why__motto">🧪 MËSO. KUPTO. EKSPLORO.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--alt" id="cmimet">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">💰 Çmimet</span>
+          <h2 class="section__title">Investo në arsimin tënd</h2>
+          <p class="section__subtitle">Mësim online individual ose në grup, me program të përshtatur sipas nevojave të çdo nxënësi dhe studenti.</p>
+        </header>
+
+        <div class="pricing-grid reveal">
+
+          <!-- University -->
+          <div class="pricing-card pricing-card--featured">
+            <div class="pricing-card__header">
+              <span class="pricing-card__level">🎓 Universitet</span>
+              <h3>Kimi Analitike I &amp; II</h3>
+            </div>
+            <div class="pricing-card__body">
+              <div class="price-row">
+                <span class="price-row__label">👤 Mësim Individual</span>
+                <span class="price-row__value">1,000 <small>den / orë</small></span>
+              </div>
+              <div class="price-row">
+                <span class="price-row__label">👥 Mësim në Grup (3+ persona)</span>
+                <span class="price-row__value">700 <small>den / person / orë</small></span>
+              </div>
+              <div class="price-packages">
+                <p class="price-packages__title">📦 Paketa Individuale</p>
+                <div class="package-item"><span>4 orë</span><span>3,800 den</span></div>
+                <div class="package-item"><span>8 orë</span><span>7,200 den</span></div>
+              </div>
+              <div class="pricing-card__extra">
+                <p class="pricing-card__extra-title">🔬 Tema, Projekte &amp; Punime</p>
+                <ul>
+                  <li>Tema nga Kimi Analitike</li>
+                  <li>Projekte dhe detyra projektuese</li>
+                  <li>Punime seminarike</li>
+                  <li>Punime diplome në fushën e Kimisë Analitike</li>
+                  <li>Përgatitje për prezantime dhe mbrojtje</li>
+                </ul>
+                <p class="pricing-card__note">Çmimi përcaktohet sipas temës, kërkesave dhe kompleksitetit të punës.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- High School -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__level">🎓 Shkollë e Mesme – Viti I–IV</span>
+            </div>
+            <div class="pricing-card__body">
+              <div class="price-row">
+                <span class="price-row__label">👤 Mësim Individual</span>
+                <span class="price-row__value">600 <small>den / orë</small></span>
+              </div>
+              <div class="price-row">
+                <span class="price-row__label">👥 Mësim në Grup (3+ persona)</span>
+                <span class="price-row__value">450 <small>den / person / orë</small></span>
+              </div>
+              <div class="price-packages">
+                <p class="price-packages__title">📦 Paketa Individuale</p>
+                <div class="package-item"><span>4 orë</span><span>2,300 den</span></div>
+                <div class="package-item"><span>8 orë</span><span>4,400 den</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grades 6-9 -->
+          <div class="pricing-card">
+            <div class="pricing-card__header">
+              <span class="pricing-card__level">🧪 Klasat 6–9</span>
+            </div>
+            <div class="pricing-card__body">
+              <div class="price-row">
+                <span class="price-row__label">👤 Mësim Individual</span>
+                <span class="price-row__value">500 <small>den / orë</small></span>
+              </div>
+              <div class="price-row">
+                <span class="price-row__label">👥 Mësim në Grup (3+ persona)</span>
+                <span class="price-row__value">400 <small>den / person / orë</small></span>
+              </div>
+              <div class="price-packages">
+                <p class="price-packages__title">📦 Paketa Individuale</p>
+                <div class="package-item"><span>4 orë</span><span>1,900 den</span></div>
+                <div class="package-item"><span>8 orë</span><span>3,600 den</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="kontakt">
+      <div class="container">
+        <div class="contact__inner reveal">
+          <div class="contact__content">
+            <span class="section__label">Kontakt</span>
+            <h2 class="section__title">Gati për të filluar?</h2>
+            <p>Na kontakto për të planifikuar mësimin tënd – individual ose në grup, online.</p>
+            <div class="contact__cta">
+              <a href="mailto:info@chemedu.mk" class="btn btn--primary btn--lg">Na shkruaj</a>
+            </div>
+          </div>
+          <div class="contact__brand">
+            <p class="contact__logo">🧪 ChemEdu</p>
+            <p class="contact__tagline">Learn Chemistry. Understand the Science.</p>
+            <p class="contact__motto">MËSO. KUPTO. EKSPLORO.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Mbyll">×</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Paraprake">‹</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Tjetra">›</button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 ChemEdu. Të gjitha të drejtat e rezervuara.</p>
+      <p class="footer__tagline">Learn Chemistry. Understand the Science.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
